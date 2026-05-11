@@ -44,7 +44,8 @@ export default function HoursCalculator() {
       description="Calculate work hours between two times, including break deductions and overtime."
       breadcrumbs={[{ label: "Date & Time" }, { label: "Hours Calculator" }]}
       icon={<Clock className="w-5 h-5" />}
-    >
+      canonicalPath="/datetime/hours"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5">

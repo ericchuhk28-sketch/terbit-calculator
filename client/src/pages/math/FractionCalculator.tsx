@@ -35,7 +35,9 @@ export default function FractionCalculator() {
   const opLabels: Record<string, string> = { add: "+", subtract: "−", multiply: "×", divide: "÷" };
 
   return (
-    <CalculatorLayout title="Fraction Calculator" description="Add, subtract, multiply, and divide fractions with automatic simplification." breadcrumbs={[{ label: "Math" }, { label: "Fraction Calculator" }]} icon={<Calculator className="w-5 h-5" />}>
+    <CalculatorLayout title="Fraction Calculator" description="Add, subtract, multiply, and divide fractions with automatic simplification." breadcrumbs={[{ label: "Math" }, { label: "Fraction Calculator" }]} icon={<Calculator className="w-5 h-5" />}
+      canonicalPath="/math/fraction"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="flex items-end gap-3">

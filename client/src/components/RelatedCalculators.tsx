@@ -12,7 +12,7 @@ interface RelatedCalculatorsProps {
   title?: string;
 }
 
-export function RelatedCalculators({ calculators, title = "Related Calculators" }: RelatedCalculatorsProps) {
+export default function RelatedCalculators({ calculators, title = "Related Calculators" }: RelatedCalculatorsProps) {
   return (
     <div className="mt-12 pt-8 border-t border-border">
       <h3 className="text-xl font-semibold mb-6">{title}</h3>

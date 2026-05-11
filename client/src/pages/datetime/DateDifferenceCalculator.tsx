@@ -45,7 +45,9 @@ export default function DateDifferenceCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Date Difference Calculator" description="Calculate the exact number of days, weeks, months, and years between two dates." breadcrumbs={[{ label: "Date & Time" }, { label: "Date Difference" }]} icon={<Clock className="w-5 h-5" />}>
+    <CalculatorLayout title="Date Difference Calculator" description="Calculate the exact number of days, weeks, months, and years between two dates." breadcrumbs={[{ label: "Date & Time" }, { label: "Date Difference" }]} icon={<Clock className="w-5 h-5" />}
+      canonicalPath="/datetime/date-difference"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Start Date</Label><Input type="date" value={date1} onChange={e => setDate1(e.target.value)} /></div>

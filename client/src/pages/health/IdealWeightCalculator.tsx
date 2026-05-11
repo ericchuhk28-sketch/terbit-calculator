@@ -47,7 +47,9 @@ export default function IdealWeightCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Ideal Weight Calculator" description="Estimate your ideal body weight using multiple established formulas." breadcrumbs={[{ label: "Health" }, { label: "Ideal Weight Calculator" }]} icon={<Heart className="w-5 h-5" />}>
+    <CalculatorLayout title="Ideal Weight Calculator" description="Estimate your ideal body weight using multiple established formulas." breadcrumbs={[{ label: "Health" }, { label: "Ideal Weight Calculator" }]} icon={<Heart className="w-5 h-5" />}
+      canonicalPath="/health/ideal-weight"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Gender</Label>

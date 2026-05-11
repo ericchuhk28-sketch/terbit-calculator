@@ -51,7 +51,9 @@ export default function SalaryCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Salary Calculator" description="Convert between hourly, weekly, monthly, and annual salary figures." breadcrumbs={[{ label: "Financial" }, { label: "Salary Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Salary Calculator" description="Convert between hourly, weekly, monthly, and annual salary figures." breadcrumbs={[{ label: "Financial" }, { label: "Salary Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/salary"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Salary Amount</Label>

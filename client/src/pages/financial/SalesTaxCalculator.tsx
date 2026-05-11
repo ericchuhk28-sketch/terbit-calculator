@@ -39,7 +39,9 @@ export default function SalesTaxCalculator() {
   }, [result, price, taxRate]);
 
   return (
-    <CalculatorLayout title="Sales Tax Calculator" description="Calculate the sales tax amount and total price for any purchase." breadcrumbs={[{ label: "Financial" }, { label: "Sales Tax Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Sales Tax Calculator" description="Calculate the sales tax amount and total price for any purchase." breadcrumbs={[{ label: "Financial" }, { label: "Sales Tax Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/sales-tax"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Before-Tax Price</Label>

@@ -57,7 +57,9 @@ export default function LoanCalculator() {
   }, [result, amount, rate, term]);
 
   return (
-    <CalculatorLayout title="Loan Calculator" description="Calculate monthly payments and total interest for any personal or auto loan." breadcrumbs={[{ label: "Financial" }, { label: "Loan Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Loan Calculator" description="Calculate monthly payments and total interest for any personal or auto loan." breadcrumbs={[{ label: "Financial" }, { label: "Loan Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/loan"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Loan Amount</Label>

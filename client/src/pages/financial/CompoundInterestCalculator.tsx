@@ -62,7 +62,9 @@ export default function CompoundInterestCalculator() {
   }, [result, principal, rate, years, compound]);
 
   return (
-    <CalculatorLayout title="Compound Interest Calculator" description="Calculate how your investment grows with compound interest over time." breadcrumbs={[{ label: "Financial" }, { label: "Compound Interest" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Compound Interest Calculator" description="Calculate how your investment grows with compound interest over time." breadcrumbs={[{ label: "Financial" }, { label: "Compound Interest" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/compound-interest"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Principal Amount</Label>

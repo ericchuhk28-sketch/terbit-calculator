@@ -194,7 +194,8 @@ export default function ScientificCalculator() {
       description="Full scientific calculator with trigonometric functions, logarithms, memory, and more."
       breadcrumbs={[{ label: "Math" }, { label: "Scientific Calculator" }]}
       icon={<Calculator className="w-5 h-5" />}
-    >
+      canonicalPath="/scientific"
+      >
       <div className="max-w-md mx-auto">
         {/* Display */}
         <div className="calc-display rounded-2xl p-5 mb-3 min-h-[110px] flex flex-col justify-end shadow-lg">

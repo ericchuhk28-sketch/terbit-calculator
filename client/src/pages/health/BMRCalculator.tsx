@@ -42,7 +42,9 @@ export default function BMRCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="BMR Calculator" description="Calculate your Basal Metabolic Rate — the calories your body burns at complete rest." breadcrumbs={[{ label: "Health" }, { label: "BMR Calculator" }]} icon={<Heart className="w-5 h-5" />}>
+    <CalculatorLayout title="BMR Calculator" description="Calculate your Basal Metabolic Rate — the calories your body burns at complete rest." breadcrumbs={[{ label: "Health" }, { label: "BMR Calculator" }]} icon={<Heart className="w-5 h-5" />}
+      canonicalPath="/health/bmr"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="flex gap-3">

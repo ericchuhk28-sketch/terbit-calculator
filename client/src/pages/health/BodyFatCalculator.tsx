@@ -65,7 +65,9 @@ export default function BodyFatCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Body Fat Calculator" description="Estimate body fat percentage using the U.S. Navy circumference method." breadcrumbs={[{ label: "Health" }, { label: "Body Fat Calculator" }]} icon={<Heart className="w-5 h-5" />}>
+    <CalculatorLayout title="Body Fat Calculator" description="Estimate body fat percentage using the U.S. Navy circumference method." breadcrumbs={[{ label: "Health" }, { label: "Body Fat Calculator" }]} icon={<Heart className="w-5 h-5" />}
+      canonicalPath="/health/body-fat"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Gender</Label>

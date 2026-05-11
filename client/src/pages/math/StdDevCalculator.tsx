@@ -30,7 +30,9 @@ export default function StdDevCalculator() {
   };
 
   return (
-    <CalculatorLayout title="Standard Deviation Calculator" description="Calculate mean, variance, and standard deviation for any dataset." breadcrumbs={[{ label: "Math" }, { label: "Standard Deviation" }]} icon={<Calculator className="w-5 h-5" />}>
+    <CalculatorLayout title="Standard Deviation Calculator" description="Calculate mean, variance, and standard deviation for any dataset." breadcrumbs={[{ label: "Math" }, { label: "Standard Deviation" }]} icon={<Calculator className="w-5 h-5" />}
+      canonicalPath="/math/std-dev"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5">

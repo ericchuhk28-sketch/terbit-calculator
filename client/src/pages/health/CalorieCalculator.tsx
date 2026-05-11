@@ -51,7 +51,9 @@ export default function CalorieCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Calorie Calculator" description="Calculate your daily calorie needs (TDEE) based on the Mifflin-St Jeor equation." breadcrumbs={[{ label: "Health" }, { label: "Calorie Calculator" }]} icon={<Heart className="w-5 h-5" />}>
+    <CalculatorLayout title="Calorie Calculator" description="Calculate your daily calorie needs (TDEE) based on the Mifflin-St Jeor equation." breadcrumbs={[{ label: "Health" }, { label: "Calorie Calculator" }]} icon={<Heart className="w-5 h-5" />}
+      canonicalPath="/health/calorie"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="flex gap-3">

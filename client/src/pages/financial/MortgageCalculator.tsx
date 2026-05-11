@@ -86,6 +86,7 @@ export default function MortgageCalculator() {
       description="Calculate your monthly mortgage payment, total interest, and full payment schedule."
       breadcrumbs={[{ label: "Financial" }, { label: "Mortgage Calculator" }]}
       icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/mortgage"
       pdfSections={pdfSections}
       calculatorType="mortgage"
     >

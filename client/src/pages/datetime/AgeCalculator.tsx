@@ -52,7 +52,9 @@ export default function AgeCalculator() {
   }, [result]);
 
   return (
-    <CalculatorLayout title="Age Calculator" description="Calculate exact age in years, months, and days between any two dates." breadcrumbs={[{ label: "Date & Time" }, { label: "Age Calculator" }]} icon={<Clock className="w-5 h-5" />}>
+    <CalculatorLayout title="Age Calculator" description="Calculate exact age in years, months, and days between any two dates." breadcrumbs={[{ label: "Date & Time" }, { label: "Age Calculator" }]} icon={<Clock className="w-5 h-5" />}
+      canonicalPath="/datetime/age"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Date of Birth</Label><Input type="date" value={birthDate} onChange={e => setBirthDate(e.target.value)} /></div>

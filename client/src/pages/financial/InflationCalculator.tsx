@@ -45,7 +45,9 @@ export default function InflationCalculator() {
   }, [result, amount, inflationRate, years]);
 
   return (
-    <CalculatorLayout title="Inflation Calculator" description="See how inflation erodes purchasing power and what today's money will be worth in the future." breadcrumbs={[{ label: "Financial" }, { label: "Inflation Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Inflation Calculator" description="See how inflation erodes purchasing power and what today's money will be worth in the future." breadcrumbs={[{ label: "Financial" }, { label: "Inflation Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/inflation"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Amount Today</Label>

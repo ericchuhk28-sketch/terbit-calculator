@@ -63,7 +63,9 @@ export default function InvestmentCalculator() {
   }, [result, initial, monthly, rate, years]);
 
   return (
-    <CalculatorLayout title="Investment Calculator" description="Project future investment value with initial deposit, monthly contributions, and compound growth." breadcrumbs={[{ label: "Financial" }, { label: "Investment Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}>
+    <CalculatorLayout title="Investment Calculator" description="Project future investment value with initial deposit, monthly contributions, and compound growth." breadcrumbs={[{ label: "Financial" }, { label: "Investment Calculator" }]} icon={<TrendingUp className="w-5 h-5" />}
+      canonicalPath="/financial/investment"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Initial Investment</Label>

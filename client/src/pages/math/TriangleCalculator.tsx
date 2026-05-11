@@ -31,7 +31,9 @@ export default function TriangleCalculator() {
   };
 
   return (
-    <CalculatorLayout title="Triangle Calculator" description="Calculate area, perimeter, and all angles of a triangle from its three side lengths." breadcrumbs={[{ label: "Math" }, { label: "Triangle Calculator" }]} icon={<Calculator className="w-5 h-5" />}>
+    <CalculatorLayout title="Triangle Calculator" description="Calculate area, perimeter, and all angles of a triangle from its three side lengths." breadcrumbs={[{ label: "Math" }, { label: "Triangle Calculator" }]} icon={<Calculator className="w-5 h-5" />}
+      canonicalPath="/math/triangle"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <p className="text-sm text-muted-foreground">Enter the three side lengths of the triangle.</p>

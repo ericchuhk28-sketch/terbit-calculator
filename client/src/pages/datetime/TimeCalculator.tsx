@@ -31,7 +31,9 @@ export default function TimeCalculator() {
   const pad = (n: number) => String(n).padStart(2, "0");
 
   return (
-    <CalculatorLayout title="Time Calculator" description="Add or subtract time values in hours, minutes, and seconds." breadcrumbs={[{ label: "Date & Time" }, { label: "Time Calculator" }]} icon={<Clock className="w-5 h-5" />}>
+    <CalculatorLayout title="Time Calculator" description="Add or subtract time values in hours, minutes, and seconds." breadcrumbs={[{ label: "Date & Time" }, { label: "Time Calculator" }]} icon={<Clock className="w-5 h-5" />}
+      canonicalPath="/datetime/time"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div>

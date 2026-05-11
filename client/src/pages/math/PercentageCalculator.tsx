@@ -27,7 +27,9 @@ export default function PercentageCalculator() {
   };
 
   return (
-    <CalculatorLayout title="Percentage Calculator" description="Calculate percentages, percentage change, and percentage of a value." breadcrumbs={[{ label: "Math" }, { label: "Percentage Calculator" }]} icon={<Calculator className="w-5 h-5" />}>
+    <CalculatorLayout title="Percentage Calculator" description="Calculate percentages, percentage change, and percentage of a value." breadcrumbs={[{ label: "Math" }, { label: "Percentage Calculator" }]} icon={<Calculator className="w-5 h-5" />}
+      canonicalPath="/math/percentage"
+      >
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-6">
           <div className="p-4 rounded-xl border border-border bg-card space-y-3">

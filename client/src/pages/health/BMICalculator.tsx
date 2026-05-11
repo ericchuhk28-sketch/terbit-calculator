@@ -61,7 +61,7 @@ export default function BMICalculator() {
   }, [result, unit, weight, height, weightLbs, heightFt, heightIn]);
 
   return (
-    <CalculatorLayout title="BMI Calculator" description="Calculate your Body Mass Index using metric or imperial measurements." breadcrumbs={[{ label: "Health" }, { label: "BMI Calculator" }]} icon={<Heart className="w-5 h-5" />} pdfSections={pdfSections} calculatorType="bmi">
+    <CalculatorLayout title="BMI Calculator" description="Calculate your Body Mass Index using metric or imperial measurements." breadcrumbs={[{ label: "Health" }, { label: "BMI Calculator" }]} icon={<Heart className="w-5 h-5" />} pdfSections={pdfSections} calculatorType="bmi" canonicalPath="/health/bmi">
       <div className="grid md:grid-cols-2 gap-8 max-w-3xl">
         <div className="space-y-5">
           <div className="space-y-1.5"><Label>Unit System</Label>
