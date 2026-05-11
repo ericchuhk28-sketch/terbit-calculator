@@ -1,0 +1,82 @@
+# Terbit Calculator - Robots.txt
+# Last Updated: May 11, 2026
+# Purpose: Guide search engine crawlers and manage crawl budget
+
+# ==================== DEFAULT RULES ====================
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /cache/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+Disallow: /*?*page=
+Disallow: /search?
+Disallow: /results?
+
+# Allow specific API endpoints if needed
+Allow: /api/public/
+
+# Crawl delay and request rate
+Crawl-delay: 1
+Request-rate: 30/60
+
+# ==================== GOOGLEBOT SPECIFIC ====================
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Crawl-delay: 0
+Request-rate: 100/60
+
+# ==================== BINGBOT SPECIFIC ====================
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Crawl-delay: 1
+Request-rate: 30/60
+
+# ==================== YANDEX BOT ====================
+User-agent: YandexBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Crawl-delay: 1
+
+# ==================== BLOCK AGGRESSIVE BOTS ====================
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# ==================== SITEMAP ====================
+Sitemap: https://terbit-calculator.com/sitemap.xml
+
+# ==================== COMMENTS ====================
+# This robots.txt file controls how search engines crawl terbit-calculator.com
+# 
+# Key Features:
+# - Allows all public pages for indexing
+# - Blocks admin, API, and private sections
+# - Prevents crawling of duplicate pages (sort, filter, pagination)
+# - Optimizes crawl budget with appropriate delays
+# - Blocks aggressive third-party bots (Ahrefs, Semrush, etc.)
+# - Specifies sitemap location for better discovery
+#
+# Update Schedule: Review quarterly and update as needed
+# Last Verified: 2026-05-11

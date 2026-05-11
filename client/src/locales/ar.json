@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "procurement": "المشتريات",
+    "financial": "المالية",
+    "health": "الصحة",
+    "math": "الرياضيات",
+    "datetime": "التاريخ والوقت",
+    "history": "السجل",
+    "darkMode": "الوضع الداكن",
+    "lightMode": "الوضع الفاتح"
+  },
+  "home": {
+    "hero_title": "حاسبات مجانية من تيربيت",
+    "hero_subtitle": "نحن نوفر وقتك",
+    "hero_desc": "أكثر من 25 حاسبة إلكترونية للمالية والصحة والرياضيات والمشتريات وغيرها.",
+    "search_placeholder": "ابحث عن حاسبة...",
+    "all_calculators": "جميع الحاسبات",
+    "featured": "الأكثر استخداماً"
+  },
+  "common": {
+    "calculate": "احسب",
+    "reset": "إعادة تعيين",
+    "result": "النتيجة",
+    "export_pdf": "تصدير PDF",
+    "copy": "نسخ",
+    "share": "مشاركة",
+    "save_history": "حفظ في السجل",
+    "loading": "جارٍ التحميل...",
+    "error": "حدث خطأ",
+    "required": "مطلوب",
+    "optional": "اختياري"
+  },
+  "fx": {
+    "title": "حاسبة الصرف الأجنبي",
+    "from": "من",
+    "to": "إلى",
+    "amount": "المبلغ",
+    "get_rates": "الحصول على الأسعار الحية",
+    "convert": "تحويل",
+    "rate_info": "يتم تحديث الأسعار عند الطلب",
+    "refresh": "تحديث",
+    "quick_table": "جدول التحويل السريع",
+    "all_rates": "جميع أسعار الصرف"
+  },
+  "tlc": {
+    "title": "حاسبة التكلفة الإجمالية للوصول",
+    "subtitle": "احسب التكلفة الحقيقية للمنتج من المنشأ إلى الوجهة",
+    "product_cost": "تكلفة المنتج",
+    "freight": "الشحن",
+    "insurance": "التأمين",
+    "customs_duty": "الرسوم الجمركية",
+    "vat": "ضريبة القيمة المضافة",
+    "brokerage": "رسوم الوسيط الجمركي",
+    "handling": "رسوم الميناء",
+    "last_mile": "التوصيل الأخير",
+    "total_landed_cost": "إجمالي تكلفة الوصول",
+    "per_unit": "التكلفة لكل وحدة",
+    "export_report": "تصدير التقرير",
+    "remove_watermark": "إزالة العلامة المائية — 1.00 دولار أمريكي"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "zh-TW": "繁體中文",
+    "zh-CN": "简体中文",
+    "ja": "日本語",
+    "ko": "한국어",
+    "ms": "Bahasa Melayu",
+    "th": "ภาษาไทย",
+    "id": "Bahasa Indonesia",
+    "ms-BN": "Melayu Brunei",
+    "ar": "العربية"
+  }
+}

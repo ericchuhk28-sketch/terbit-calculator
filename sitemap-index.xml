@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Sitemap -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Financial Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-financial.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Health Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-health.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Math Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-math.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- DateTime Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-datetime.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Procurement Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-procurement.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Travel Calculators Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-travel.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+  <!-- Blog/Articles Sitemap (Future) -->
+  <sitemap>
+    <loc>https://terbit-calculator.com/sitemap-blog.xml</loc>
+    <lastmod>2026-05-11T00:00:00Z</lastmod>
+  </sitemap>
+
+</sitemapindex>

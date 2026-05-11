@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /history
+Disallow: /credits
+
+Sitemap: https://terbit-calculator.com/sitemap.xml
