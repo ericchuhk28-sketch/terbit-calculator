@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1777556706195,
+      "tag": "0000_concerned_silver_fox",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777556824313,
+      "tag": "0001_blushing_talon",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1777560602085,
+      "tag": "0002_rich_trauma",
+      "breakpoints": true
+    }
+  ]
+}

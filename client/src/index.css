@@ -1,0 +1,364 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* ============================================================
+   TERBIT BRAND THEME
+   Primary: Forest Green  (#1f6b1f → oklch(0.46 0.16 142))
+   Accent:  Yellow-Green  (#c8d400 → oklch(0.84 0.18 112))
+   ============================================================ */
+
+:root {
+  /* Terbit Brand Tokens */
+  --terbit-green:          oklch(0.46 0.16 142);
+  --terbit-green-dark:     oklch(0.32 0.14 142);
+  --terbit-green-light:    oklch(0.60 0.16 142);
+  --terbit-yellow:         oklch(0.84 0.18 112);
+  --terbit-yellow-dark:    oklch(0.72 0.18 112);
+  --terbit-gradient:       linear-gradient(135deg, oklch(0.32 0.14 142), oklch(0.54 0.16 142));
+  --terbit-gradient-hero:  linear-gradient(135deg, oklch(0.28 0.13 142) 0%, oklch(0.46 0.16 142) 60%, oklch(0.56 0.15 130) 100%);
+  --terbit-gradient-soft:  linear-gradient(135deg, oklch(0.96 0.04 142), oklch(0.94 0.05 112));
+
+  /* Calculator UI */
+  --calc-btn-bg:           oklch(0.96 0.02 142);
+  --calc-btn-hover:        oklch(0.90 0.04 142);
+  --calc-btn-active:       oklch(0.84 0.07 142);
+  --calc-operator-bg:      oklch(0.90 0.07 112);
+  --calc-operator-hover:   oklch(0.82 0.12 112);
+  --calc-equals-bg:        oklch(0.46 0.16 142);
+  --calc-display-bg:       oklch(0.18 0.07 142);
+
+  /* Semantic Colors */
+  --primary:               oklch(0.46 0.16 142);
+  --primary-foreground:    oklch(0.99 0.005 142);
+  --secondary:             oklch(0.94 0.03 142);
+  --secondary-foreground:  oklch(0.32 0.14 142);
+  --accent:                oklch(0.92 0.07 112);
+  --accent-foreground:     oklch(0.28 0.13 142);
+  --muted:                 oklch(0.94 0.02 142);
+  --muted-foreground:      oklch(0.50 0.06 142);
+  --destructive:           oklch(0.55 0.22 25);
+  --destructive-foreground:oklch(0.99 0 0);
+  --background:            oklch(0.98 0.01 142);
+  --foreground:            oklch(0.14 0.05 142);
+  --card:                  oklch(1.0 0 0);
+  --card-foreground:       oklch(0.14 0.05 142);
+  --popover:               oklch(1.0 0 0);
+  --popover-foreground:    oklch(0.14 0.05 142);
+  --border:                oklch(0.88 0.03 142);
+  --input:                 oklch(0.88 0.03 142);
+  --ring:                  oklch(0.46 0.16 142);
+  --radius:                0.6rem;
+
+  /* Charts */
+  --chart-1:               oklch(0.46 0.16 142);
+  --chart-2:               oklch(0.84 0.18 112);
+  --chart-3:               oklch(0.60 0.16 142);
+  --chart-4:               oklch(0.72 0.18 112);
+  --chart-5:               oklch(0.38 0.14 142);
+
+  /* Sidebar */
+  --sidebar:               oklch(0.97 0.02 142);
+  --sidebar-foreground:    oklch(0.14 0.05 142);
+  --sidebar-primary:       oklch(0.46 0.16 142);
+  --sidebar-primary-foreground: oklch(0.99 0.005 142);
+  --sidebar-accent:        oklch(0.92 0.07 112);
+  --sidebar-accent-foreground: oklch(0.28 0.13 142);
+  --sidebar-border:        oklch(0.88 0.03 142);
+  --sidebar-ring:          oklch(0.46 0.16 142);
+}
+
+.dark {
+  --terbit-gradient:       linear-gradient(135deg, oklch(0.54 0.16 142), oklch(0.68 0.15 130));
+  --terbit-gradient-hero:  linear-gradient(135deg, oklch(0.18 0.07 142) 0%, oklch(0.30 0.12 142) 60%, oklch(0.38 0.14 130) 100%);
+  --terbit-gradient-soft:  linear-gradient(135deg, oklch(0.20 0.06 142), oklch(0.22 0.06 112));
+
+  --calc-btn-bg:           oklch(0.22 0.06 142);
+  --calc-btn-hover:        oklch(0.28 0.08 142);
+  --calc-btn-active:       oklch(0.33 0.09 142);
+  --calc-operator-bg:      oklch(0.28 0.10 112);
+  --calc-operator-hover:   oklch(0.35 0.13 112);
+  --calc-equals-bg:        oklch(0.54 0.16 142);
+  --calc-display-bg:       oklch(0.10 0.04 142);
+
+  --primary:               oklch(0.60 0.16 142);
+  --primary-foreground:    oklch(0.12 0.05 142);
+  --secondary:             oklch(0.22 0.06 142);
+  --secondary-foreground:  oklch(0.94 0.02 142);
+  --accent:                oklch(0.28 0.09 112);
+  --accent-foreground:     oklch(0.94 0.02 142);
+  --muted:                 oklch(0.22 0.05 142);
+  --muted-foreground:      oklch(0.64 0.05 142);
+  --destructive:           oklch(0.60 0.22 25);
+  --destructive-foreground:oklch(0.99 0 0);
+  --background:            oklch(0.13 0.05 142);
+  --foreground:            oklch(0.95 0.01 142);
+  --card:                  oklch(0.17 0.05 142);
+  --card-foreground:       oklch(0.95 0.01 142);
+  --popover:               oklch(0.17 0.05 142);
+  --popover-foreground:    oklch(0.95 0.01 142);
+  --border:                oklch(0.26 0.06 142);
+  --input:                 oklch(0.26 0.06 142);
+  --ring:                  oklch(0.60 0.16 142);
+
+  --chart-1:               oklch(0.60 0.16 142);
+  --chart-2:               oklch(0.84 0.18 112);
+  --chart-3:               oklch(0.70 0.14 142);
+  --chart-4:               oklch(0.76 0.16 112);
+  --chart-5:               oklch(0.50 0.14 142);
+
+  --sidebar:               oklch(0.15 0.05 142);
+  --sidebar-foreground:    oklch(0.95 0.01 142);
+  --sidebar-accent:        oklch(0.28 0.09 112);
+  --sidebar-accent-foreground: oklch(0.94 0.02 142);
+  --sidebar-border:        oklch(0.26 0.06 142);
+  --sidebar-ring:          oklch(0.60 0.16 142);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+  }
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [type="button"]:not(:disabled),
+  [type="submit"]:not(:disabled),
+  [type="reset"]:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled) {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .flex {
+    min-height: 0;
+    min-width: 0;
+  }
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1280px;
+    }
+  }
+}
+
+/* ── Calculator Button Styles ── */
+.calc-btn {
+  background-color: var(--calc-btn-bg);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  transition: all 0.12s ease;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.calc-btn:hover {
+  background-color: var(--calc-btn-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(31, 107, 31, 0.12);
+}
+.calc-btn:active {
+  background-color: var(--calc-btn-active);
+  transform: translateY(0);
+  box-shadow: none;
+}
+.calc-btn-operator {
+  background-color: var(--calc-operator-bg);
+  color: oklch(0.32 0.14 112);
+  font-weight: 600;
+}
+.dark .calc-btn-operator { color: oklch(0.88 0.16 112); }
+.calc-btn-operator:hover { background-color: var(--calc-operator-hover); }
+.calc-btn-equals {
+  background: var(--terbit-gradient);
+  color: white;
+  font-weight: 700;
+  border: none;
+}
+.calc-btn-equals:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(31, 107, 31, 0.35);
+}
+.calc-btn-clear {
+  background-color: oklch(0.94 0.04 25);
+  color: oklch(0.45 0.20 25);
+  font-weight: 600;
+}
+.dark .calc-btn-clear {
+  background-color: oklch(0.22 0.06 25);
+  color: oklch(0.75 0.18 25);
+}
+.calc-display {
+  background-color: var(--calc-display-bg);
+  color: white;
+  font-family: 'JetBrains Mono', monospace;
+  border-radius: var(--radius-lg);
+}
+
+/* ── Utility Classes ── */
+.gradient-text {
+  background: var(--terbit-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.result-highlight {
+  background: var(--terbit-gradient-soft);
+  border-left: 4px solid var(--terbit-green);
+}
+.terbit-hero {
+  background: var(--terbit-gradient-hero);
+}
+.terbit-section-green {
+  background-color: var(--terbit-green);
+  color: white;
+}
+.terbit-badge-yellow {
+  background-color: var(--terbit-yellow);
+  color: oklch(0.20 0.08 112);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+/* ── Animations ── */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.page-enter { animation: fadeInUp 0.28s ease forwards; }
+.slide-in   { animation: slideInRight 0.28s ease forwards; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted-foreground); }
+
+
+/* ── RTL Support (Arabic / ar locale) ── */
+[dir="rtl"] {
+  font-family: 'Poppins', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+}
+
+/* Flip flex row directions for RTL */
+[dir="rtl"] .flex-row          { flex-direction: row-reverse; }
+[dir="rtl"] .space-x-2 > * + * { margin-right: 0.5rem; margin-left: 0; }
+[dir="rtl"] .space-x-3 > * + * { margin-right: 0.75rem; margin-left: 0; }
+[dir="rtl"] .space-x-4 > * + * { margin-right: 1rem; margin-left: 0; }
+
+/* Text alignment */
+[dir="rtl"] .text-left  { text-align: right; }
+[dir="rtl"] .text-right { text-align: left; }
+
+/* Navigation and header */
+[dir="rtl"] nav,
+[dir="rtl"] header { direction: rtl; }
+
+/* Input fields */
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+  direction: rtl;
+}
+
+/* Padding/margin logical adjustments */
+[dir="rtl"] .pl-4 { padding-left: 0; padding-right: 1rem; }
+[dir="rtl"] .pr-4 { padding-right: 0; padding-left: 1rem; }
+[dir="rtl"] .pl-3 { padding-left: 0; padding-right: 0.75rem; }
+[dir="rtl"] .pr-3 { padding-right: 0; padding-left: 0.75rem; }
+[dir="rtl"] .ml-2 { margin-left: 0; margin-right: 0.5rem; }
+[dir="rtl"] .mr-2 { margin-right: 0; margin-left: 0.5rem; }
+[dir="rtl"] .ml-3 { margin-left: 0; margin-right: 0.75rem; }
+[dir="rtl"] .mr-3 { margin-right: 0; margin-left: 0.75rem; }
+[dir="rtl"] .ml-4 { margin-left: 0; margin-right: 1rem; }
+[dir="rtl"] .mr-4 { margin-right: 0; margin-left: 1rem; }
+
+/* Border radius flip for RTL */
+[dir="rtl"] .rounded-l-lg { border-radius: 0 0.5rem 0.5rem 0; }
+[dir="rtl"] .rounded-r-lg { border-radius: 0.5rem 0 0 0.5rem; }
+
+/* Dropdown menus */
+[dir="rtl"] .dropdown-menu { right: auto; left: 0; }
+
+/* Icon placement in buttons */
+[dir="rtl"] .btn-icon-left  { order: 1; }
+[dir="rtl"] .btn-icon-right { order: -1; }

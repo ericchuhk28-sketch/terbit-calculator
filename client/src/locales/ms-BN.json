@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Laman Utama",
+    "procurement": "Perolehan",
+    "financial": "Kewangan",
+    "health": "Kesihatan",
+    "math": "Matematik",
+    "datetime": "Tarikh & Masa",
+    "history": "Sejarah",
+    "darkMode": "Mod Gelap",
+    "lightMode": "Mod Cerah"
+  },
+  "home": {
+    "hero_title": "Kalkulator Percuma oleh Terbit",
+    "hero_subtitle": "Kami menjimatkan masa anda",
+    "hero_desc": "Lebih 25 kalkulator dalam talian untuk kewangan, kesihatan, matematik, perolehan dan banyak lagi.",
+    "search_placeholder": "Cari kalkulator...",
+    "all_calculators": "Semua Kalkulator",
+    "featured": "Pilihan Utama"
+  },
+  "common": {
+    "calculate": "Kira",
+    "reset": "Set Semula",
+    "result": "Keputusan",
+    "export_pdf": "Eksport PDF",
+    "copy": "Salin",
+    "share": "Kongsi",
+    "save_history": "Simpan ke Sejarah",
+    "loading": "Memuatkan...",
+    "error": "Ralat berlaku",
+    "required": "Diperlukan",
+    "optional": "Pilihan"
+  },
+  "fx": {
+    "title": "Kalkulator Pertukaran Asing",
+    "from": "Daripada",
+    "to": "Kepada",
+    "amount": "Jumlah",
+    "get_rates": "Dapatkan Kadar Semasa",
+    "convert": "Tukar",
+    "rate_info": "Kadar dikemas kini atas permintaan",
+    "refresh": "Muat Semula",
+    "quick_table": "Jadual Penukaran Pantas",
+    "all_rates": "Semua Kadar Pertukaran"
+  },
+  "tlc": {
+    "title": "Kalkulator Kos Pendaratan Penuh",
+    "subtitle": "Kira kos sebenar produk dari asal ke destinasi",
+    "product_cost": "Kos Produk",
+    "freight": "Pengangkutan",
+    "insurance": "Insurans",
+    "customs_duty": "Duti Kastam",
+    "vat": "GST/Cukai",
+    "brokerage": "Ejen Kastam",
+    "handling": "Pengendalian Pelabuhan",
+    "last_mile": "Penghantaran Akhir",
+    "total_landed_cost": "Jumlah Kos Pendaratan",
+    "per_unit": "Kos Seunit",
+    "export_report": "Eksport Laporan",
+    "remove_watermark": "Buang Tera Air — USD 1.00"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "zh-TW": "繁體中文",
+    "zh-CN": "简体中文",
+    "ja": "日本語",
+    "ko": "한국어",
+    "ms": "Bahasa Melayu",
+    "th": "ภาษาไทย",
+    "id": "Bahasa Indonesia",
+    "ms-BN": "Melayu Brunei",
+    "ar": "العربية"
+  }
+}
